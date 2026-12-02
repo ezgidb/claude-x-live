@@ -48,3 +48,36 @@ ifadesine sadık özetlenmiştir; yorum ayrı satırdadır.
   gizlilik maddesi; siyasi rakip alınmaz (kabul kuralı).
 - "%20" sabit oran değil: G-2 önerisi uygulanır — insan **günlük sabit kapasite** olarak tanımlanır, eşik doğruluğa göre
   kendini ayarlar; doğruluk alt sınırla raporlanır (G-3).
+
+---
+
+## Tur 3 — Gri alan sınırları
+
+| Soru | Yanıt |
+|---|---|
+| Kimlik çizgisinde ayrışan tepki (S3.3 yerine sorulan, Ulukaya örneğine uyarlanmış soru) | **Üç yöntem de ayrı ayrı seçilebilir olsun:** (1) gönderi düzeyinde söylem payı, (2) + kimliksiz kitle büyüklüğü ve olaylar arası örtüşme, (3) Future Bright tipi geçici kişi segmenti. |
+| S3.1 Uyum ayarı | **Danışan başına karar** (önerilen). |
+| S3.2 Adla izleme eşiği | Seçim yapmadı, soru sordu: **"Adıyla izlemek yerine, daha önce atılan şu tweet tarzında atan hesaplar takip edilsin" gibi bir yöntem risk açısından fayda sağlar mı, özellikle az takipçili hesaplar için?** |
+| S3.4 "Organize mi" | **1. ve 2. seçenek seçilebilir olsun:** isimsiz toplu işaret ya da + kamusal hesaplar adla; hangisiyle çalışılacağını kullanıcı seçer. |
+
+**Ekip şefinin S3.2'deki soruya yanıtı (kullanıcıya iletildi):**
+- **Hesabı izlersen fayda sağlamaz, risk artar.** "Şu tarz yazan hesapları bul, sonra onları izle" yönteminde sistem yine
+  bir **kişi listesi** oluşturup olaylar boyunca izliyor. Listeye girme ölçütü içerik (söylem) olduğu için liste dolaylı bir
+  görüş listesine dönüşür. X'in "kullanıcıları izleme" ve "hassas bilgiye göre gruplama" yasaklarına doğrudan girer.
+  **Az takipçili hesaplarda risk daha yüksektir:** bunlar sıradan kişilerdir, "kamusal figür" savunması yoktur.
+- **Kalıbı izlersen fayda sağlar.** Aynı fikrin güvenli hâli: "şu tarz tweet"i bir **içerik kalıbı** olarak tanımlamak
+  (örnek gönderiler + ifadeler + anlam benzerliği). Sistem bu kalıba benzeyen **her yeni gönderiyi** yazarından bağımsız
+  yakalar, yazarı saklamaz. Kazanım: aynı anlatı yeni hesaplardan da gelse yakalanır (hesap izlemede kaçardı). Kalıp,
+  hacim ve yayılım ölçülür. Risk yeşil–sarı.
+- **Ara varyant:** tek bir olayın penceresi içinde (ör. 72 saat) yazar kimliği yalnız tekrarları ayıklamak ve yayılımı
+  ölçmek için geçici tutulur, sonra silinir. X'te turuncu (G1-B ile aynı); yalnız genişletilmiş profilde ve avukat
+  onayıyla.
+- Kullanıcıdan "kalıp izleme" yönteminin kabulü ve eşik sorusunun (S3.2) son hâli Tur 5'te teyit edilecek.
+
+**Plana etkisi:**
+- Danışan başına **seçilebilir yöntem menüsü:** kimlik ayrımı için 3 seviye, "organize mi" için 2 seviye. Her seçim
+  danışanın uyum profiline ve denetim kaydına yazılır.
+- **Seviye 3 (Future Bright tipi kişi segmenti)** menüde yer alır ama **kilitli** başlar: X verisinde G1-B (turuncu) ve
+  etnik segmentte KVKK turuncu–kırmızı (G-7). Açılması için: avukatın yazılı görüşü + kullanıcının danışan bazında kayıtlı
+  onayı + en küçük grup ≥ 50 + otomatik silme kaydı. Etnik köken segmenti avukat ayrıca onaylamadıkça açılmaz.
+- Alarm kural motoruna yeni kural türü: **"içerik kalıbı"** (örnek gönderilerle tanımlanan anlatı; yazar saklanmaz).
