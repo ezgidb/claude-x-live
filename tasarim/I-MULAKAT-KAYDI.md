@@ -81,3 +81,34 @@ ifadesine sadık özetlenmiştir; yorum ayrı satırdadır.
   etnik segmentte KVKK turuncu–kırmızı (G-7). Açılması için: avukatın yazılı görüşü + kullanıcının danışan bazında kayıtlı
   onayı + en küçük grup ≥ 50 + otomatik silme kaydı. Etnik köken segmenti avukat ayrıca onaylamadıkça açılmaz.
 - Alarm kural motoruna yeni kural türü: **"içerik kalıbı"** (örnek gönderilerle tanımlanan anlatı; yazar saklanmaz).
+
+---
+
+## Tur 4 — İşletme
+
+| Soru | Yanıt |
+|---|---|
+| S4.1 Etiketçi | **Ekibimden biri.** |
+| S4.2 Kullanıcının süresi | **İki kişi ayırabilir:** biri haftada 1 saatten az → **en zor örnekler**; diğeri haftada ~3 saat → **ikinci derece zor örnekler**. Programı iyileştirmek için bir süre sürdürülebilir; kullanıcı, sistem bu geri dönüşlerden öğrendikçe yükün azalacağını düşünüyor ve bunu soruyor. |
+| S4.3 Hız sözü | **Kararı ekip şefine bıraktı.** Pazarlama stratejisi üst düzey hizmet. "15 dakika" en üst (VIP) paket olmalı. İstek: sistemin yeteneklerine göre, kârlılığı yüksek tutan ve üst düzey hizmet imajını bozmayan bir yöntem. |
+| S4.4 Teslim biçimi | **Danışana pano yok; sistemi yalnız kullanıcı görür.** Sistem kullanıcının üzerinde çalışabileceği **hem anlık notlar hem dönemsel raporlar** hazırlar; danışana giden metni kullanıcı düzenler ve gönderir. |
+
+**Ekip şefinin S4.2'deki soruya yanıtı (kullanıcıya iletildi):** Evet, ama sıfıra inmez.
+- Örnek kütüphanesi büyüdükçe sistem benzer gönderilerde kendisi karar verir; insana giden pay düşer (plan: başta
+  %30–50, olgun dönemde %5–10).
+- Üç iş kalıcıdır: (1) **kör denetim örneği**: "%90 doğru" iddiasının tek kanıtı; küçük ama sürekli (bütün danışanlar
+  için haftada ~50–100 gönderi). (2) **Yenilik**: yeni danışan, yeni olay, yeni deyim ya da lakap çıktığında sistem
+  yeniden örneğe ihtiyaç duyar. (3) **Kural onayı**: sistemin önerdiği kuralları bir insan onaylar.
+- Beklenen seyir: ilk 1–2 ay iki kişinin önerdiği süre tam kullanılır; 3. aydan sonra ikinci derece zor örnekler
+  azalır, en zor örnekler ve denetim örneği kalır.
+
+**Plana etkisi:**
+- **Üç katmanlı insan kontrolü:** etiketçi (günlük kuyruk) → 3 saatlik kişi (ikinci derece zor, haftalık) →
+  1 saatlik kişi (en zor + kural onayı, haftalık). G-3'teki "ikinci göz" bu iki kişiden gelir; zorluğa göre yönlendirme
+  kuyruğa yazılır. Tek etiketçi yanlılığı sorunu büyük ölçüde kapanır.
+- **Danışana pano yok:** X içeriğini danışana aktarma sınırı (G-1) pratikte sorun olmaktan çıkar; danışan raporunda kısa
+  alıntı + bağlantı kuralı yeterli. A3'teki pano güvenlik işi düşer.
+- **Çıktılar "taslak":** anlık not ve dönemsel rapor kullanıcının düzenleyeceği taslaklar olarak üretilir; her sayı
+  dayanak denetiminden geçer, kullanıcı onaylamadan dışarı çıkmaz.
+- **Hizmet paketleri** (hız ve kapsam basamakları) ekip şefi tarafından tasarlanacak; PLAN'a "hizmet paketleri ve
+  maliyet basamakları" bölümü olarak girer.
