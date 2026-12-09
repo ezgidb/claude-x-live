@@ -112,3 +112,52 @@ ifadesine sadık özetlenmiştir; yorum ayrı satırdadır.
   dayanak denetiminden geçer, kullanıcı onaylamadan dışarı çıkmaz.
 - **Hizmet paketleri** (hız ve kapsam basamakları) ekip şefi tarafından tasarlanacak; PLAN'a "hizmet paketleri ve
   maliyet basamakları" bölümü olarak girer.
+
+---
+
+## Tur 5 — Öncelik ve zamanlama
+
+| Soru | Yanıt |
+|---|---|
+| Kalıp izleme (S3.2 teyidi) | Seçenek yerine ihtiyaç tarif etti: **"Tekrar benim için önemli. Belirli tarz tweet atanlar hakaret, iftira gibi belirli şekilde tekrarlarsa, danışanımın dava etme hakkını kullanmak istemesi gibi bir durum oluşabilir."** |
+| S5.1 Başlama | **Evet, paralel başlansın** (önerilen): sayım ve alarm hemen, gönderi okuma avukatı bekler. |
+| S5.2 Kriz bütçesi | **Aşamalı olsun:** sınıra %25 kala haber versin; kullanıcı **kullanım çubuğunu canlı izleyebilsin**; sonra soruyla seçilebilsin: "%X artır", "limit X olsun" ya da "limiti kaldır". Kullanıcı soruyor: limiti kaldırmak riskli mi? |
+| S5.3 X'e yazılı soru | **Hayır, sormayalım.** |
+| S3.2 Adla izleme eşiği | Açık seçim yapılmadı. S5.3 yanıtı ve kalıp izleme kararıyla varsayılan: **adla izleme yalnız beyanı kamusal hesaplarda** (siyasetçi, parti, kurum, medya, kulüp, kurumsal kimliğiyle yazan gazeteci). Kullanıcı aksini söylerse değişir. |
+
+**Ekip şefinin "tekrar" ihtiyacına yanıtı:**
+- Bu, "belirli görüşteki hesapları izlemek"ten **farklı bir amaçtır**: danışana yönelik, hukuka aykırı olabilecek içeriği
+  (hakaret, iftira, tehdit) **bir hakkı kullanmak için** belgelemek. KVKK'da ayrı bir dayanağı var ("bir hakkın tesisi,
+  kullanılması veya korunması", md. 5/2-e). Ölçüt kişinin görüşü değil, içeriğin danışana yönelik ve olası hukuka aykırı
+  olmasıdır. Bu yüzden genel hesap listesinden çok daha savunulabilir.
+- Tasarım: **"hukuki delil dosyası"** modu.
+  1. Kalıp izleme, danışanı hedef alan "olası hakaret/iftira/tehdit" gönderisini işaretler. Sistem yalnız **"olası"**
+     der; hukuki niteleme avukatın işidir.
+  2. Kullanıcı işaretli gönderiyi dosyaya **elle** alır (otomatik değil). Yalnız dosyadaki gönderiler için yazar
+     kimliği, bağlantı ve zaman saklanır.
+  3. Aynı yazardan yeni işaretli gönderi gelince dosyaya eklenir ve "tekrar" sayılır. Tekrar bilgisi yalnız dosyaya
+     alınmış yazarlar için tutulur; geri kalan herkes kimliksiz kalır.
+  4. Dosya ayrı ve erişimi kısıtlı tutulur, her erişim kayda geçer. Saklama süresi avukatça belirlenir.
+  5. **Delilin kalıcılığı:** X kuralları, silinen gönderinin sistemden de silinmesini istiyor. Delil bu yüzden API
+     verisine bırakılmaz. Avukatın seçeceği bir **e-tespit / noter tespiti** ya da avukatın yönteminde danışan
+     tarafının elle aldığı kayıtla güvenceye alınır. Sistem "tespit yaptırın" hatırlatması üretir.
+- Risk: KVKK 🟢–🟡 (hak kullanımı dayanağı, dar amaç). X 🟡 (dar amaçlı, danışana yönelik içerikle sınırlı kullanıcı
+  takibi; silme uyumu korunur). Avukata gidecek sorular: §5/2-e dayanağı bu kullanıma uyar mı; saklama süresi; e-tespit
+  yöntemi; işaretlemenin "olası suç" bildirimi gibi algılanma riski.
+
+**Ekip şefinin "limiti kaldırmak riskli mi" sorusuna yanıtı:** Evet, tamamen kaldırmak riskli.
+- Futbol içeren bir sponsorluk krizinde günlük ilgili gönderi 100–200 bine çıkabilir: yalnız X okuma maliyeti günde
+  500–1.000 $ [kendi hesabım: 0,005 $ × gönderi; yazar ücreti ayrıca alınırsa ~3 katı]. Bir yazılım hatası (döngü)
+  limitsiz durumda sabaha kadar fark edilmez. X'in hesap başına aylık 3 milyon okuma tavanı da bütün danışanları birlikte
+  durdurabilir.
+- Öneri: "limiti kaldır" yerine **"kriz modu"**: seçilen süre (24 ya da 48 saat) boyunca danışan limiti kalkar, süre
+  bitince eski limite kendiliğinden döner. Bu sürede her %25'lik ek harcamada bildirim gelir. Hesap düzeyinde
+  değişmeyen bir **güvenlik tavanı** (X'in harcama tavanı ayarı) her zaman kalır.
+
+**Plana etkisi:**
+- Yeni modül: **hukuki delil dosyası** (dar amaçlı tekrar takibi). Varsayılan kapalı; danışan bazında açılır;
+  avukat görüşüne bağlı.
+- **Aşamalı bütçe:** danışan başına canlı kullanım çubuğu; %75'te bildirim; artırma seçenekleri (%X, tutar, kriz modu);
+  hesap düzeyinde güvenlik tavanı.
+- **A0 ile A1 paralel:** "gerçek veriyle çalışılmaz" kuralı "gönderi okuma yapılmaz" diye daralır.
+- **X'e yazılı soru gönderilmez.** Aktör defteri yalnız beyanı kamusal hesaplarla sınırlı açılır; risk kaydına yazılır.
